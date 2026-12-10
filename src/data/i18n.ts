@@ -1,4 +1,5 @@
 import type { Category, Series } from '@/data/portfolio';
+import { seriesText } from '@/data/portfolio';
 
 export type Language = 'en' | 'de' | 'pl';
 
@@ -218,38 +219,11 @@ export const copy: Record<Language, SiteCopy> = {
 };
 
 export const categoryLabels: Record<Language, Record<Category, string>> = {
-  en: { Music: 'Music', Portraiture: 'Portraiture', Family: 'Family', Editorial: 'Editorial' },
-  de: { Music: 'Musik', Portraiture: 'Porträt', Family: 'Familie', Editorial: 'Editorial' },
-  pl: { Music: 'Muzyka', Portraiture: 'Portret', Family: 'Rodzina', Editorial: 'Editorial' },
-};
-
-export const localizedSeries: Record<Language, Record<string, Pick<Series, 'title' | 'note' | 'year'>>> = {
-  en: {
-    'album-covers': { title: 'Album Covers', year: 'Selected works', note: 'Cover art created for individual musicians and ensembles — released by labels including Avi-music, Genuin, Prospero Classical and Ars Production.' },
-    musicians: { title: 'Musicians', year: 'Ongoing', note: 'Portraits of the artists I photograph. As a trained violinist, I relate to the people in front of my lens through a shared language of intuition, sensitivity and discipline.' },
-    encounters: { title: 'Encounters', year: 'Ongoing', note: 'Photography based on the moment and the encounter — personal, imaginative, and attentive to the individual energy of each subject.' },
-    childhood: { title: 'Carefree Hours', year: 'Ongoing', note: 'The beauty and softness of carefree childhood moments — the small, unrepeatable gestures of growing up.' },
-    editorial: { title: 'Editorial & Fashion', year: 'New direction', note: 'A newer branch of my portfolio — editorial and fashion portraiture, extending the intimacy of music photography into the studio and magazine page.' },
-    chamber: { title: 'Chamber', year: 'Ongoing', note: 'Ensembles photographed at work — rehearsals, sessions and the quiet geometry of people listening to each other.' },
-  },
-  de: {
-    'album-covers': { title: 'Albumcover', year: 'Ausgewählte Arbeiten', note: 'Covergestaltung für Musikerinnen, Musiker und Ensembles — veröffentlicht bei Labels wie Avi-music, Genuin, Prospero Classical und Ars Production.' },
-    musicians: { title: 'Musiker', year: 'Laufend', note: 'Porträts von Künstlerinnen und Künstlern. Als ausgebildete Geigerin verbinde ich mich mit den Menschen vor meiner Kamera über Intuition, Sensibilität und Disziplin.' },
-    encounters: { title: 'Begegnungen', year: 'Laufend', note: 'Fotografie aus dem Moment und der Begegnung — persönlich, imaginativ und aufmerksam für die individuelle Energie jedes Motivs.' },
-    childhood: { title: 'Unbeschwerte Stunden', year: 'Laufend', note: 'Die Schönheit und Sanftheit unbeschwerter Kindheitsmomente — die kleinen, unwiederholbaren Gesten des Aufwachsens.' },
-    editorial: { title: 'Editorial & Mode', year: 'Neue Richtung', note: 'Ein neuer Zweig meines Portfolios — redaktionelle und modische Porträts, die die Intimität der Musikfotografie in Studio und Magazin tragen.' },
-    chamber: { title: 'Kammermusik', year: 'Laufend', note: 'Ensembles bei der Arbeit — Proben, Sessions und die stille Geometrie von Menschen, die einander zuhören.' },
-  },
-  pl: {
-    'album-covers': { title: 'Okładki płyt', year: 'Wybrane prace', note: 'Okładki tworzone dla muzyków i zespołów — wydawane przez wytwórnie takie jak Avi-music, Genuin, Prospero Classical i Ars Production.' },
-    musicians: { title: 'Muzycy', year: 'Ongoing', note: 'Portrety artystów, których fotografuję. Jako skrzypaczka łączę się z osobami przed obiektywem poprzez wspólny język intuicji, wrażliwości i dyscypliny.' },
-    encounters: { title: 'Spotkania', year: 'Ongoing', note: 'Fotografia oparta na chwili i spotkaniu — osobista, wyobrażeniowa i uważna na indywidualną energię każdej osoby.' },
-    childhood: { title: 'Beztroskie chwile', year: 'Ongoing', note: 'Piękno i miękkość beztroskich chwil dzieciństwa — małe, niepowtarzalne gesty dorastania.' },
-    editorial: { title: 'Editorial i moda', year: 'Nowy kierunek', note: 'Nowsza część mojego portfolio — portret modowy i redakcyjny, który przenosi bliskość fotografii muzycznej do studia i magazynu.' },
-    chamber: { title: 'Kameralnie', year: 'Ongoing', note: 'Zespoły przy pracy — próby, sesje i cicha geometria osób, które się wzajemnie słuchają.' },
-  },
+  en: { CDCovers: 'CD Covers', Personal: 'Personal', Press: 'Press', Video: 'Video', Studio: 'Studio' },
+  de: { CDCovers: 'CD-Covers', Personal: 'Personal', Press: 'Presse', Video: 'Video', Studio: 'Studio' },
+  pl: { CDCovers: 'Okładki', Personal: 'Personalne', Press: 'Prasa', Video: 'Wideo', Studio: 'Studio' },
 };
 
 export function getSeriesText(language: Language, item: Series) {
-  return localizedSeries[language][item.id] ?? item;
+  return seriesText(language, item);
 }

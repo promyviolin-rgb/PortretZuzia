@@ -77,6 +77,10 @@ export default function Contact({ language }: Props) {
 
       <div className="hairline mt-24 flex flex-col gap-2 border-t pt-6 text-[10px] uppercase tracking-[0.18em] text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
         <p>© {new Date().getFullYear()} Zuzanna Specjal</p>
+        <p className="flex gap-4">
+          <a href={`${import.meta.env.BASE_URL}impressum.html`} className="hover:underline">Impressum</a>
+          <a href={`${import.meta.env.BASE_URL}datenschutz.html`} className="hover:underline">Datenschutz</a>
+        </p>
         <p>{text.footerNote}</p>
         <div className="flex gap-4 sm:hidden">
           <a href={links.instagram} target="_blank" rel="noreferrer">Instagram</a>

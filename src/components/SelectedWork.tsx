@@ -43,6 +43,7 @@ export default function SelectedWork({ language, seriesList, onOpen }: Props) {
           const localized = getSeriesText(language, item);
           return (
             <SeriesCard
+              image={item.cover}
               key={item.id}
               title={localized.title}
               category={categoryLabels[language][item.category]}

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Language } from '@/data/i18n';
 import { categoryLabels, copy, getSeriesText } from '@/data/i18n';
+import { CATEGORY_ORDER } from '@/data/portfolio';
 import type { Category, Series } from '@/data/portfolio';
 
 interface Props {
@@ -21,7 +22,7 @@ export default function GalleryHome({ language, seriesList, onNavigate, onOpen }
   const visibleSeries = filter === 'all' ? seriesList : seriesList.filter((item) => item.category === filter);
   const activeSeries = visibleSeries[activeIndex] ?? visibleSeries[0];
   const activeText = getSeriesText(language, activeSeries);
-  const categories: Filter[] = ['all', 'Portraiture', 'Music', 'Family', 'Editorial'];
+  const categories: Filter[] = ['all', ...CATEGORY_ORDER];
 
   useEffect(() => {
     setLine(0);

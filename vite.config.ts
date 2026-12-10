@@ -4,6 +4,8 @@ import { fileURLToPath, URL } from 'node:url';
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  // Strona żyje na https://promyviolin-rgb.github.io/PortretZuzia/ — dlatego base.
+  base: '/PortretZuzia/',
   plugins: [react()],
   resolve: {
     alias: {

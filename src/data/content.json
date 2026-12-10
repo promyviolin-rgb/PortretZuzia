@@ -1,0 +1,156 @@
+{
+  "_instrukcja": "TEN PLIK JEST DO EDYCJI. Zmieniasz tutaj teksty, podpisy i nazwy plików zdjęć. Zdjęcia wgrywasz do katalogu public/photos/. Po zapisaniu zmiany strona przebudowuje się sama w ciągu ok. 2 minut.",
+  "site": {
+    "email": "info@zuzannaspecjal.com",
+    "instagram": "https://instagram.com/zuzannaspecjal",
+    "facebook": "",
+    "location": {
+      "en": "Berlin, Germany — working internationally",
+      "de": "Berlin, Deutschland — auch international",
+      "pl": "Berlin, Niemcy — także międzynarodowo"
+    }
+  },
+  "series": [
+    {
+      "id": "cd-covers",
+      "category": "CDCovers",
+      "cover": "",
+      "span": 7,
+      "topOffset": "none",
+      "text": {
+        "en": {
+          "title": "CD Covers",
+          "year": "Selected works",
+          "note": "Cover art for individual musicians and ensembles — released by labels including Avi-music, Genuin, Prospero Classical and Ars Production."
+        },
+        "de": {
+          "title": "CD-Covers",
+          "year": "Ausgewählte Arbeiten",
+          "note": "Covergestaltung für Solistinnen, Solisten und Ensembles — erschienen bei Avi-music, Genuin, Prospero Classical und Ars Production."
+        },
+        "pl": {
+          "title": "Okładki płyt",
+          "year": "Wybrane prace",
+          "note": "Projekty okładek dla solistów i zespołów — wydane m.in. przez Avi-music, Genuin, Prospero Classical i Ars Production."
+        }
+      },
+      "photos": [
+        { "file": "", "ratio": "1:1", "caption": { "en": "Cover — artist, label, year", "de": "Cover — Künstler, Label, Jahr", "pl": "Okładka — artysta, wytwórnia, rok" } },
+        { "file": "", "ratio": "1:1", "caption": { "en": "Cover — artist, label, year", "de": "Cover — Künstler, Label, Jahr", "pl": "Okładka — artysta, wytwórnia, rok" } },
+        { "file": "", "ratio": "1:1", "caption": { "en": "Cover — artist, label, year", "de": "Cover — Künstler, Label, Jahr", "pl": "Okładka — artysta, wytwórnia, rok" } }
+      ]
+    },
+    {
+      "id": "personal",
+      "category": "Personal",
+      "cover": "",
+      "span": 5,
+      "topOffset": "lg",
+      "text": {
+        "en": {
+          "title": "Personal",
+          "year": "Ongoing",
+          "note": "Portraits made from the encounter — personal, imaginative, attentive to the individual energy of each person in front of the camera."
+        },
+        "de": {
+          "title": "Personal",
+          "year": "Fortlaufend",
+          "note": "Porträts aus der Begegnung heraus — persönlich, fantasievoll und aufmerksam für die individuelle Energie jedes Menschen vor der Kamera."
+        },
+        "pl": {
+          "title": "Personalne",
+          "year": "Ciąg dalszy",
+          "note": "Portrety powstające ze spotkania — osobiste, wyobraźniowe, uważne na indywidualną energię każdej osoby przed obiektywem."
+        }
+      },
+      "photos": [
+        { "file": "", "ratio": "4:5", "caption": { "en": "Portrait — name, year", "de": "Porträt — Name, Jahr", "pl": "Portret — imię, rok" } },
+        { "file": "", "ratio": "3:2", "caption": { "en": "Portrait — name, year", "de": "Porträt — Name, Jahr", "pl": "Portret — imię, rok" } },
+        { "file": "", "ratio": "2:3", "caption": { "en": "Portrait — name, year", "de": "Porträt — Name, Jahr", "pl": "Portret — imię, rok" } }
+      ]
+    },
+    {
+      "id": "press",
+      "category": "Press",
+      "cover": "",
+      "span": 5,
+      "topOffset": "sm",
+      "text": {
+        "en": {
+          "title": "Press",
+          "year": "Selected",
+          "note": "Photographs published in music publications and label catalogues."
+        },
+        "de": {
+          "title": "Presse",
+          "year": "Auswahl",
+          "note": "Fotografien in Musikzeitschriften und Label-Katalogen."
+        },
+        "pl": {
+          "title": "Prasa",
+          "year": "Wybór",
+          "note": "Fotografie publikowane w prasie muzycznej i katalogach wytwórni."
+        }
+      },
+      "photos": [
+        { "file": "", "ratio": "3:2", "caption": { "en": "Publication — title, year", "de": "Veröffentlichung — Titel, Jahr", "pl": "Publikacja — tytuł, rok" } },
+        { "file": "", "ratio": "4:3", "caption": { "en": "Publication — title, year", "de": "Veröffentlichung — Titel, Jahr", "pl": "Publikacja — tytuł, rok" } }
+      ]
+    },
+    {
+      "id": "video",
+      "category": "Video",
+      "cover": "",
+      "span": 6,
+      "topOffset": "none",
+      "text": {
+        "en": {
+          "title": "Video",
+          "year": "Selected",
+          "note": "Moving image — session documentation and short portraits for musicians and ensembles."
+        },
+        "de": {
+          "title": "Video",
+          "year": "Auswahl",
+          "note": "Bewegte Bilder — Session-Dokumentationen und kurze Porträts für Musikerinnen, Musiker und Ensembles."
+        },
+        "pl": {
+          "title": "Wideo",
+          "year": "Wybór",
+          "note": "Ruchomy obraz — dokumentacje sesji i krótkie portrety muzyków oraz zespołów."
+        }
+      },
+      "photos": [
+        { "file": "", "ratio": "16:9", "caption": { "en": "Video still — project, year", "de": "Videostill — Projekt, Jahr", "pl": "Kadr z wideo — projekt, rok" } }
+      ]
+    },
+    {
+      "id": "studio",
+      "category": "Studio",
+      "cover": "",
+      "span": 6,
+      "topOffset": "sm",
+      "text": {
+        "en": {
+          "title": "Studio",
+          "year": "Ongoing",
+          "note": "Work made in the studio — controlled light, quiet attention, and the space between a person and the camera."
+        },
+        "de": {
+          "title": "Studio",
+          "year": "Fortlaufend",
+          "note": "Arbeiten im Studio — kontrolliertes Licht, ruhige Aufmerksamkeit und der Raum zwischen Mensch und Kamera."
+        },
+        "pl": {
+          "title": "Studio",
+          "year": "Ciąg dalszy",
+          "note": "Prace powstałe w studiu — kontrolowane światło, spokojna uwaga i przestrzeń między człowiekiem a kamerą."
+        }
+      },
+      "photos": [
+        { "file": "", "ratio": "4:5", "caption": { "en": "Studio — project, year", "de": "Studio — Projekt, Jahr", "pl": "Studio — projekt, rok" } },
+        { "file": "", "ratio": "3:2", "caption": { "en": "Studio — project, year", "de": "Studio — Projekt, Jahr", "pl": "Studio — projekt, rok" } }
+      ]
+    }
+  ]
+}
